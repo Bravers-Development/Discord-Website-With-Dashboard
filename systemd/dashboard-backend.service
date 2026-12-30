@@ -1,0 +1,24 @@
+[Unit]
+Description=Bravers dashboard backend
+After=network-online.target
+Wants=network-online.target
+ConditionPathExists=/etc/bravers/dashboard.env
+
+[Service]
+Type=simple
+User=bravers-dashboard
+Group=bravers-dashboard
+WorkingDirectory=/opt/bravers/dashboard
+EnvironmentFile=/etc/bravers/dashboard.env
+ExecStart=/usr/bin/npm start
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+ReadWritePaths=/var/lib/bravers-dashboard
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="82" y1="55" x2="1121" y2="618" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#100919"/>
+      <stop offset="0.5" stop-color="#090711"/>
+      <stop offset="1" stop-color="#150918"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="0" cy="0" r="1" gradientTransform="matrix(445 0 0 365 1010 180)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7728A8" stop-opacity=".37"/>
+      <stop offset="1" stop-color="#7728A8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow" cx="0" cy="0" r="1" gradientTransform="matrix(400 0 0 315 1047 545)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BE263B" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#BE263B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="574" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF526A"/>
+      <stop offset="1" stop-color="#AD55F5"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="833" y1="91" x2="1128" y2="506" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A1025"/>
+      <stop offset="1" stop-color="#100A17"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#D5BAF2" stroke-opacity=".055"/>
+    </pattern>
+    <filter id="shadow" x="797" y="65" width="389" height="500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="19"/>
+      <feOffset dy="13"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".42"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect x="0" y="0" width="1200" height="630" rx="0"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#background)" d="M0 0h1200v630H0z"/>
+    <path fill="url(#purpleGlow)" d="M0 0h1200v630H0z"/>
+    <path fill="url(#redGlow)" d="M0 0h1200v630H0z"/>
+    <path fill="url(#grid)" d="M0 0h1200v630H0z"/>
+    <circle cx="1028" cy="314" r="236" stroke="#D4B2F0" stroke-opacity=".09"/>
+    <circle cx="1028" cy="314" r="194" stroke="#D4B2F0" stroke-opacity=".08" stroke-dasharray="2 10"/>
+    <path d="M0 566h664" stroke="url(#accent)" stroke-opacity=".3"/>
+    <path d="M42 55h34" stroke="#F14A61" stroke-width="3" stroke-linecap="round"/>
+    <text x="89" y="61" fill="#D6C6E7" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="3.5">BRAVERS  /  DISCORD BOT</text>
+
+    <text x="78" y="224" fill="#FFF9FC" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">Your server,</text>
+    <text x="78" y="316" fill="#FFF9FC" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-3">always <tspan fill="url(#accent)">protected.</tspan></text>
+
+    <text x="82" y="375" fill="#B9AEBF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400">Smart security, smooth music, and moderation</text>
+    <text x="82" y="408" fill="#B9AEBF" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400">tools to keep your Discord community thriving.</text>
+
+    <g transform="translate(82 469)">
+      <rect width="186" height="42" rx="21" fill="#191221" stroke="#AF55EE" stroke-opacity=".42"/>
+      <circle cx="21" cy="21" r="4" fill="#BF73F3"/>
+      <text x="36" y="26" fill="#EAE1F0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">ADVANCED SECURITY</text>
+      <rect x="198" width="100" height="42" rx="21" fill="#191221" stroke="#F05267" stroke-opacity=".4"/>
+      <circle cx="219" cy="21" r="4" fill="#F05267"/>
+      <text x="233" y="26" fill="#EAE1F0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">MUSIC</text>
+      <rect x="310" width="131" height="42" rx="21" fill="#191221" stroke="#D6C6E7" stroke-opacity=".2"/>
+      <circle cx="331" cy="21" r="4" fill="#C6A7E3"/>
+      <text x="345" y="26" fill="#EAE1F0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600">MODERATION</text>
+    </g>
+
+    <g filter="url(#shadow)">
+      <rect x="858" y="104" width="288" height="394" rx="31" fill="url(#panel)" stroke="#C188ED" stroke-opacity=".29"/>
+      <rect x="877" y="123" width="250" height="356" rx="21" stroke="#FFFFFF" stroke-opacity=".065"/>
+      <circle cx="1002" cy="292" r="124" fill="#9A42D2" fill-opacity=".12"/>
+      <circle cx="1002" cy="292" r="112" stroke="#C17CEB" stroke-opacity=".22"/>
+      <circle cx="1002" cy="292" r="96" stroke="#F05267" stroke-opacity=".15" stroke-dasharray="3 8"/>
+      <image x="920" y="210" width="164" height="164" preserveAspectRatio="xMidYMid meet" xlink:href="/bravers-logo.png"/>
+      <rect x="934" y="404" width="136" height="34" rx="17" fill="#21152B" stroke="#C17CEB" stroke-opacity=".24"/>
+      <circle cx="952" cy="421" r="4" fill="#75E2A5"/>
+      <text x="964" y="426" fill="#EADFF2" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">ONLINE &amp; READY</text>
+    </g>
+
+    <text x="82" y="584" fill="#85788D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="1.2">BRAVERS DISCORD BOT</text>
+    <text x="1117" y="584" text-anchor="end" fill="#85788D" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" letter-spacing="1.2">BUILT FOR YOUR COMMUNITY</text>
+  </g>
+</svg>

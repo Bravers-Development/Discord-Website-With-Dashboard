@@ -1,0 +1,13 @@
+project_id = "ermspkrvdpdkqrjislmz"
+
+[functions.discord-auth]
+verify_jwt = false
+
+[functions.servercount-update]
+verify_jwt = false
+
+[functions.servercount]
+verify_jwt = false
+
+[functions.send-report]
+verify_jwt = false

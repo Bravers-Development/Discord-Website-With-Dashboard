@@ -1,0 +1,57 @@
+
+{
+  "name": "Bravers Discord Bot - Best Discord Bot 2026",
+  "short_name": "Bravers Bot",
+  "description": "The best Discord bot 2026 with advanced security, music, giveaways & moderation. Fastest stable bot competing with Dyno, Krypton & Sapphire.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f23",
+  "theme_color": "#ef4444",
+  "orientation": "portrait-primary",
+  "categories": ["social", "productivity", "utilities", "games", "music"],
+  "lang": "en-US",
+  "scope": "/",
+  "id": "bravers-discord-bot",
+  "screenshots": [
+    {
+      "src": "/bravers-logo.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Bot to Server",
+      "short_name": "Add Bot",
+      "description": "Invite Bravers Bot to your Discord server",
+      "url": "/?action=invite",
+      "icons": [
+        {
+          "src": "/bravers-logo-circle.png",
+          "sizes": "512x512"
+        }
+      ]
+    },
+    {
+      "name": "View Features",
+      "short_name": "Features",
+      "description": "Explore all bot features",
+      "url": "/features",
+      "icons": [
+        {
+          "src": "/bravers-logo-circle.png",
+          "sizes": "512x512"
+        }
+      ]
+    }
+  ],
+  "icons": [
+    {
+      "src": "/bravers-logo-circle.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
