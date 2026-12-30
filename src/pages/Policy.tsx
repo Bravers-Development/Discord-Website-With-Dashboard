@@ -348,8 +348,8 @@ const Policy = () => {
                             <p className="text-white/80 leading-relaxed">
                               If you have any questions about these Terms, please contact us at:
                             </p>
-                            <a href="mailto:contact@braversbot.xyz" className="text-branding-red hover:underline block mt-2">
-                              contact@braversbot.xyz
+                            <a href="mailto:braversdev@proton.me" className="text-branding-red hover:underline block mt-2">
+                              braversdev@proton.me
                             </a>
                             <p className="text-white/80 mt-2">
                               Or join our 

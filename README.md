@@ -235,9 +235,13 @@ public/               Static public assets
 
 Open an issue or pull request with a clear description of the change. Do not commit environment files, access tokens, webhook URLs, OAuth client secrets, Supabase service-role keys, or production logs. Keep API authorization checks server-side and update the relevant documentation when an endpoint or environment variable changes.
 
+## License and attribution
+
+This project is licensed under the MIT License. You may use, modify, and redistribute the code, including for commercial purposes. Keep the Bravers Development copyright notice and the MIT license text with copies or substantial portions of the code. See [LICENSE](LICENSE) for the full terms.
+
 ## Links
 
 - Support Discord: https://discord.gg/GcPyHcG6xE
-- Contact: contact@braversbot.xyz
+- Contact: [braversdev@proton.me](mailto:braversdev@proton.me)
 
 © 2026 Bravers Development Team

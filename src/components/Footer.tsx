@@ -47,8 +47,8 @@ const Footer = () => {
           <div>
             <h4 className="text-base font-semibold mb-3 text-white">Contact</h4>
             <p className="text-gray-400 text-sm mb-2">Need help with Bravers Bot?</p>
-            <a href="mailto:contact@braversbot.xyz" className="text-branding-red hover:underline text-sm">
-              contact@braversbot.xyz
+            <a href="mailto:braversdev@proton.me" className="text-branding-red hover:underline text-sm">
+              braversdev@proton.me
             </a>
             <p className="mt-3 text-gray-400 text-sm">
               Join our
